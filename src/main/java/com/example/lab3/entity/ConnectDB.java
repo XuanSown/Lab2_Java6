@@ -1,4 +1,4 @@
-package com.example.lab2.entity;
+package com.example.lab3.entity;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;

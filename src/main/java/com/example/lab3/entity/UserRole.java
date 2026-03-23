@@ -1,4 +1,4 @@
-package com.example.lab2.entity;
+package com.example.lab3.entity;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -9,7 +9,7 @@ import jakarta.persistence.Table;
 import lombok.Data;
 @Entity
 @Data
-@Table(name = "UserRoles")
+@Table(name = "userroles")
 public class UserRole {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY) 

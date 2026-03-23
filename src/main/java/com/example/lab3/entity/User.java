@@ -1,4 +1,4 @@
-package com.example.lab2.entity;
+package com.example.lab3.entity;
 import java.util.List;
 
 import jakarta.persistence.Entity;
@@ -9,7 +9,7 @@ import jakarta.persistence.Table;
 import lombok.Data;
 @Entity
 @Data
-@Table(name = "Users")
+@Table(name = "users")
 public class User {
     @Id
     String username;
